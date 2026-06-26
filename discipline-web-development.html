@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudyHub - Веб-разработка</title>
+    <link rel="stylesheet" href="./css/studyhub.css" />
+    <script>
+      window.__STUDYHUB_INITIAL_ROUTE__ = "/disciplines/web-development";
+      if (!window.location.hash || window.location.hash === '#') {
+        window.location.hash = '#' + window.__STUDYHUB_INITIAL_ROUTE__;
+      }
+    </script>
+    <script defer src="./js/app.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

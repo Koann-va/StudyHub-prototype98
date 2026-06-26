@@ -1,0 +1,97 @@
+{
+  "project": "StudyHub",
+  "description": "Clickable student dashboard prototype with local mock data.",
+  "generatedAt": "2026-06-26T07:56:00.970Z",
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/dashboard",
+      "title": "Главная"
+    },
+    {
+      "file": "dashboard.html",
+      "route": "/dashboard",
+      "title": "Главная"
+    },
+    {
+      "file": "disciplines.html",
+      "route": "/disciplines",
+      "title": "Дисциплины"
+    },
+    {
+      "file": "discipline-marketing.html",
+      "route": "/disciplines/marketing",
+      "title": "Маркетинг"
+    },
+    {
+      "file": "discipline-sociology.html",
+      "route": "/disciplines/sociology",
+      "title": "Социология"
+    },
+    {
+      "file": "discipline-data-analytics.html",
+      "route": "/disciplines/data-analytics",
+      "title": "Аналитика данных"
+    },
+    {
+      "file": "discipline-philosophy.html",
+      "route": "/disciplines/philosophy",
+      "title": "Философия"
+    },
+    {
+      "file": "discipline-foreign-language.html",
+      "route": "/disciplines/foreign-language",
+      "title": "Иностранный язык"
+    },
+    {
+      "file": "discipline-project-management.html",
+      "route": "/disciplines/project-management",
+      "title": "Управление проектами"
+    },
+    {
+      "file": "discipline-web-development.html",
+      "route": "/disciplines/web-development",
+      "title": "Веб-разработка"
+    },
+    {
+      "file": "discipline-econometrics.html",
+      "route": "/disciplines/econometrics",
+      "title": "Эконометрика"
+    },
+    {
+      "file": "tasks.html",
+      "route": "/tasks",
+      "title": "Задачи"
+    },
+    {
+      "file": "roadmaps.html",
+      "route": "/roadmaps",
+      "title": "Дорожные карты"
+    },
+    {
+      "file": "calendar.html",
+      "route": "/calendar",
+      "title": "Календарь"
+    },
+    {
+      "file": "analytics.html",
+      "route": "/analytics",
+      "title": "Аналитика"
+    },
+    {
+      "file": "notes.html",
+      "route": "/notes",
+      "title": "Заметки"
+    },
+    {
+      "file": "settings.html",
+      "route": "/settings",
+      "title": "Настройки"
+    },
+    {
+      "file": "404.html",
+      "route": "/dashboard",
+      "title": "Главная"
+    }
+  ]
+}
